@@ -2,6 +2,7 @@
 <h3>Previous Projects</h3>
 <ul>
   <li><a href="https://grandprelab.com/">Andy Grand Pre Labs</a></li>
+  <li><a href="https://donovan277.github.io/CSCI2440-Final/index.html">Fake Coffee Shop Homepage</a></li>
 </ul>
 
 <!--
